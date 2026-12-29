@@ -15,8 +15,10 @@ Usage: ./generate_header ascii_header_filename
 Note. the ascii header format should match the example ascii header (PM0024_02141_example.asciiheader) format precisely.
 
 ## generate DM trial list
+                                  generate_dmlist_diag_mod.c
 
-TBD
+  
+TBDTBDTBD
 
 ## generate acceleration (and jerk) trial lists
                                   
