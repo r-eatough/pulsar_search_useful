@@ -18,7 +18,7 @@ Note. the ascii header format should match the example ascii header (PM0024_0214
                                   generate_dmlist_diag_mod.c
 
   
-TBDTBDTBD
+Program to generate sigproc style dispersiom measure (DM) trial list, dmlist. Two points to note are: the dmlist accounts for the sample interval redundancy at the so-called "diagonal DMs" (Handbook of Pulsar Astronomy - Lorimer & Kramer 2006  6.1.1.2); again following section 6.1.1.2 and Equation 6.6 we modify t_samp to 2*t_samp 
 
 ## generate acceleration (and jerk) trial lists
                                   
